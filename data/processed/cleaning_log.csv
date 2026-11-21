@@ -1,0 +1,8 @@
+step,rows,removed
+1. raw,11000,0
+2. labels fixed,10999,1
+"3. cleaned, no empty",10999,0
+4. deduplicated,10959,40
+5. no Urdu script,10955,4
+7. length filtered,10452,503
+8. balanced sample,3000,7452
