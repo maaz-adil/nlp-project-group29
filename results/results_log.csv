@@ -1,1 +1,2 @@
 date,person,script,method,train_size,seed,accuracy,macro_f1,trainable_params,train_time_min,notes
+2026-11-23,abubakar,roman,full_ft,2400,42,0.7067,0.7067,278045186,9.5,"xlm-roberta-base, lr=2e-05, epochs=3, max_len=128, best epoch by val macro-F1"
