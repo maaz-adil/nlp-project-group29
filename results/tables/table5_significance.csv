@@ -1,0 +1,6 @@
+setup,roman_vote_acc,urdu_vote_acc,only_roman_right,only_urdu_right,p_value
+XLM-R full FT,75.0,84.3,19,47,0.0008
+XLM-R LoRA,74.3,82.3,21,45,0.0043
+mBERT full FT,74.3,80.0,19,36,0.03
+mBERT LoRA,71.3,70.0,39,35,0.7275
+Gemini zero-shot,89.3,90.0,4,6,0.7539

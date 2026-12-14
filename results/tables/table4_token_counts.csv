@@ -1,0 +1,5 @@
+model,script,mean_words,mean_tokens,tokens_per_word,pct_over_126,unk_pct
+xlmr,roman,21.7,32.0,1.48,1.1,0.0
+xlmr,urdu,22.3,29.1,1.31,0.3,0.0
+mbert,roman,21.7,35.8,1.65,2.1,0.05
+mbert,urdu,22.3,38.1,1.71,2.6,0.05

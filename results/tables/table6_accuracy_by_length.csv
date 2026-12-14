@@ -1,0 +1,5 @@
+length,reviews,roman_pct,urdu_pct,gemini_roman_pct,gemini_urdu_pct
+1-8 words,57,82.3,87.9,93.0,96.5
+9-20,135,72.5,77.2,90.4,88.1
+21-40,74,68.4,75.2,86.5,90.5
+41+,34,68.6,74.8,85.3,85.3

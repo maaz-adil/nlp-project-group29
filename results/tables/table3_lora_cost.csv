@@ -1,0 +1,5 @@
+model,script,full_ft_acc,lora_acc,lora_minus_full,full_ft_params,lora_params,lora_params_pct,full_ft_min,lora_min
+mbert,roman,73.2,70.2,-3.0,177854978,296450,0.17,2.2,1.0
+mbert,urdu,79.7,70.0,-9.7,177854978,296450,0.17,2.3,1.0
+xlmr,roman,73.9,74.3,0.4,278045186,887042,0.32,3.0,1.0
+xlmr,urdu,83.4,80.8,-2.6,278045186,887042,0.32,2.9,0.8
