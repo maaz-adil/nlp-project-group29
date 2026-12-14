@@ -1,0 +1,2 @@
+run_id,date,person,script,model,method,train_size,seed,best_epoch,epochs_run,val_acc,val_macro_f1,test_acc,test_macro_f1,trainable_params,total_params,train_time_min,val_acc_by_epoch
+roman_xlmr_full_ft_n2400_seed42,2026-12-14,Your Name,roman,xlmr,full_ft,2400,42,5,6,0.7533,0.7533,0.73,0.7299,278045186,278045186,3.1,1:0.600 2:0.653 3:0.713 4:0.677 5:0.753 6:0.730
